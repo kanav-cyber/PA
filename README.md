@@ -52,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0455-assign-cookies](https://github.com/kanav-cyber/PA/tree/main/0455-assign-cookies/) | Easy |
 | [0496-next-greater-element-i](https://github.com/kanav-cyber/PA/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/kanav-cyber/PA/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0525-contiguous-array](https://github.com/kanav-cyber/PA/tree/main/0525-contiguous-array/) | Medium |
 | [0682-baseball-game](https://github.com/kanav-cyber/PA/tree/main/0682-baseball-game/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/kanav-cyber/PA/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0735-asteroid-collision](https://github.com/kanav-cyber/PA/tree/main/0735-asteroid-collision/) | Medium |
@@ -127,6 +128,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0442-find-all-duplicates-in-an-array](https://github.com/kanav-cyber/PA/tree/main/0442-find-all-duplicates-in-an-array/) | Medium |
 | [0451-sort-characters-by-frequency](https://github.com/kanav-cyber/PA/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0496-next-greater-element-i](https://github.com/kanav-cyber/PA/tree/main/0496-next-greater-element-i/) | Easy |
+| [0525-contiguous-array](https://github.com/kanav-cyber/PA/tree/main/0525-contiguous-array/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/kanav-cyber/PA/tree/main/0692-top-k-frequent-words/) | Medium |
 | [2418-sort-the-people](https://github.com/kanav-cyber/PA/tree/main/2418-sort-the-people/) | Easy |
 ## Binary Search
@@ -312,4 +314,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0112-path-sum](https://github.com/kanav-cyber/PA/tree/main/0112-path-sum/) | Easy |
 | [0513-find-bottom-left-tree-value](https://github.com/kanav-cyber/PA/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/kanav-cyber/PA/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0525-contiguous-array](https://github.com/kanav-cyber/PA/tree/main/0525-contiguous-array/) | Medium |
 <!---LeetCode Topics End-->
