@@ -289,6 +289,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0450-delete-node-in-a-bst](https://github.com/kanav-cyber/PA/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0513-find-bottom-left-tree-value](https://github.com/kanav-cyber/PA/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/kanav-cyber/PA/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kanav-cyber/PA/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -302,6 +303,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0145-binary-tree-postorder-traversal](https://github.com/kanav-cyber/PA/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0513-find-bottom-left-tree-value](https://github.com/kanav-cyber/PA/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/kanav-cyber/PA/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kanav-cyber/PA/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -316,6 +318,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0450-delete-node-in-a-bst](https://github.com/kanav-cyber/PA/tree/main/0450-delete-node-in-a-bst/) | Medium |
 | [0513-find-bottom-left-tree-value](https://github.com/kanav-cyber/PA/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/kanav-cyber/PA/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kanav-cyber/PA/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
