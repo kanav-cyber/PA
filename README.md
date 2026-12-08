@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0009-palindrome-number](https://github.com/kanav-cyber/PA/tree/main/0009-palindrome-number/) | Easy |
 | [0202-happy-number](https://github.com/kanav-cyber/PA/tree/main/0202-happy-number/) | Easy |
 | [0326-power-of-three](https://github.com/kanav-cyber/PA/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/kanav-cyber/PA/tree/main/0342-power-of-four/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/kanav-cyber/PA/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [2413-smallest-even-multiple](https://github.com/kanav-cyber/PA/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/kanav-cyber/PA/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
@@ -30,6 +31,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0021-merge-two-sorted-lists](https://github.com/kanav-cyber/PA/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0024-swap-nodes-in-pairs](https://github.com/kanav-cyber/PA/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 | [0326-power-of-three](https://github.com/kanav-cyber/PA/tree/main/0326-power-of-three/) | Easy |
+| [0342-power-of-four](https://github.com/kanav-cyber/PA/tree/main/0342-power-of-four/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -196,6 +198,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0078-subsets](https://github.com/kanav-cyber/PA/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/kanav-cyber/PA/tree/main/0090-subsets-ii/) | Medium |
+| [0342-power-of-four](https://github.com/kanav-cyber/PA/tree/main/0342-power-of-four/) | Easy |
 ## Floyd's Cycle Finding Algorithm
 | Problem Name | Difficulty |
 | ------- | ------- |
