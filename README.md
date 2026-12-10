@@ -71,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0879-profitable-schemes](https://github.com/kanav-cyber/PA/tree/main/0879-profitable-schemes/) | Hard |
 | [0989-add-to-array-form-of-integer](https://github.com/kanav-cyber/PA/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kanav-cyber/PA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [2347-best-poker-hand](https://github.com/kanav-cyber/PA/tree/main/2347-best-poker-hand/) | Easy |
 | [2418-sort-the-people](https://github.com/kanav-cyber/PA/tree/main/2418-sort-the-people/) | Easy |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kanav-cyber/PA/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/kanav-cyber/PA/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
@@ -144,6 +145,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0692-top-k-frequent-words](https://github.com/kanav-cyber/PA/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/kanav-cyber/PA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/kanav-cyber/PA/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
+| [2347-best-poker-hand](https://github.com/kanav-cyber/PA/tree/main/2347-best-poker-hand/) | Easy |
 | [2418-sort-the-people](https://github.com/kanav-cyber/PA/tree/main/2418-sort-the-people/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -286,6 +288,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0451-sort-characters-by-frequency](https://github.com/kanav-cyber/PA/tree/main/0451-sort-characters-by-frequency/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/kanav-cyber/PA/tree/main/0692-top-k-frequent-words/) | Medium |
+| [2347-best-poker-hand](https://github.com/kanav-cyber/PA/tree/main/2347-best-poker-hand/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
