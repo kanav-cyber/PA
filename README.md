@@ -20,6 +20,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0342-power-of-four](https://github.com/kanav-cyber/PA/tree/main/0342-power-of-four/) | Easy |
 | [0779-k-th-symbol-in-grammar](https://github.com/kanav-cyber/PA/tree/main/0779-k-th-symbol-in-grammar/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/kanav-cyber/PA/tree/main/0989-add-to-array-form-of-integer/) | Easy |
+| [1248-count-number-of-nice-subarrays](https://github.com/kanav-cyber/PA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [2413-smallest-even-multiple](https://github.com/kanav-cyber/PA/tree/main/2413-smallest-even-multiple/) | Easy |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/kanav-cyber/PA/tree/main/2894-divisible-and-non-divisible-sums-difference/) | Easy |
 | [3360-stone-removal-game](https://github.com/kanav-cyber/PA/tree/main/3360-stone-removal-game/) | Easy |
@@ -70,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0867-transpose-matrix](https://github.com/kanav-cyber/PA/tree/main/0867-transpose-matrix/) | Easy |
 | [0879-profitable-schemes](https://github.com/kanav-cyber/PA/tree/main/0879-profitable-schemes/) | Hard |
 | [0989-add-to-array-form-of-integer](https://github.com/kanav-cyber/PA/tree/main/0989-add-to-array-form-of-integer/) | Easy |
+| [1248-count-number-of-nice-subarrays](https://github.com/kanav-cyber/PA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kanav-cyber/PA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2347-best-poker-hand](https://github.com/kanav-cyber/PA/tree/main/2347-best-poker-hand/) | Easy |
 | [2418-sort-the-people](https://github.com/kanav-cyber/PA/tree/main/2418-sort-the-people/) | Easy |
@@ -113,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/kanav-cyber/PA/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/kanav-cyber/PA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/kanav-cyber/PA/tree/main/1456-maximum-number-of-vowels-in-a-substring-of-given-length/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -145,6 +148,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0692-top-k-frequent-words](https://github.com/kanav-cyber/PA/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0865-smallest-subtree-with-all-the-deepest-nodes](https://github.com/kanav-cyber/PA/tree/main/0865-smallest-subtree-with-all-the-deepest-nodes/) | Medium |
 | [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/kanav-cyber/PA/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/kanav-cyber/PA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 | [2347-best-poker-hand](https://github.com/kanav-cyber/PA/tree/main/2347-best-poker-hand/) | Easy |
 | [2418-sort-the-people](https://github.com/kanav-cyber/PA/tree/main/2418-sort-the-people/) | Easy |
 ## Binary Search
@@ -377,6 +381,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0525-contiguous-array](https://github.com/kanav-cyber/PA/tree/main/0525-contiguous-array/) | Medium |
+| [1248-count-number-of-nice-subarrays](https://github.com/kanav-cyber/PA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
 ## Binary Search Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
