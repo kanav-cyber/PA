@@ -140,6 +140,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0496-next-greater-element-i](https://github.com/kanav-cyber/PA/tree/main/0496-next-greater-element-i/) | Easy |
 | [0525-contiguous-array](https://github.com/kanav-cyber/PA/tree/main/0525-contiguous-array/) | Medium |
 | [0692-top-k-frequent-words](https://github.com/kanav-cyber/PA/tree/main/0692-top-k-frequent-words/) | Medium |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/kanav-cyber/PA/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [2418-sort-the-people](https://github.com/kanav-cyber/PA/tree/main/2418-sort-the-people/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
@@ -306,6 +307,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0515-find-largest-value-in-each-tree-row](https://github.com/kanav-cyber/PA/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kanav-cyber/PA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/kanav-cyber/PA/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/kanav-cyber/PA/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kanav-cyber/PA/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Depth-First Search
 | Problem Name | Difficulty |
@@ -325,6 +327,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0515-find-largest-value-in-each-tree-row](https://github.com/kanav-cyber/PA/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kanav-cyber/PA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/kanav-cyber/PA/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/kanav-cyber/PA/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kanav-cyber/PA/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -345,6 +348,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0515-find-largest-value-in-each-tree-row](https://github.com/kanav-cyber/PA/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kanav-cyber/PA/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/kanav-cyber/PA/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/kanav-cyber/PA/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/kanav-cyber/PA/tree/main/2265-count-nodes-equal-to-average-of-subtree/) | Medium |
 ## Breadth-First Search
 | Problem Name | Difficulty |
@@ -358,6 +362,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0513-find-bottom-left-tree-value](https://github.com/kanav-cyber/PA/tree/main/0513-find-bottom-left-tree-value/) | Medium |
 | [0515-find-largest-value-in-each-tree-row](https://github.com/kanav-cyber/PA/tree/main/0515-find-largest-value-in-each-tree-row/) | Medium |
 | [0617-merge-two-binary-trees](https://github.com/kanav-cyber/PA/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/kanav-cyber/PA/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -371,16 +376,19 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/kanav-cyber/PA/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/kanav-cyber/PA/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 ## Binary Lifting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/kanav-cyber/PA/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kanav-cyber/PA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/kanav-cyber/PA/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 ## Lowest Common Ancestor
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/kanav-cyber/PA/tree/main/0235-lowest-common-ancestor-of-a-binary-search-tree/) | Medium |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/kanav-cyber/PA/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
+| [1123-lowest-common-ancestor-of-deepest-leaves](https://github.com/kanav-cyber/PA/tree/main/1123-lowest-common-ancestor-of-deepest-leaves/) | Medium |
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
