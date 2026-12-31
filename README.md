@@ -69,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0496-next-greater-element-i](https://github.com/kanav-cyber/PA/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/kanav-cyber/PA/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0525-contiguous-array](https://github.com/kanav-cyber/PA/tree/main/0525-contiguous-array/) | Medium |
+| [0605-can-place-flowers](https://github.com/kanav-cyber/PA/tree/main/0605-can-place-flowers/) | Easy |
 | [0682-baseball-game](https://github.com/kanav-cyber/PA/tree/main/0682-baseball-game/) | Easy |
 | [0692-top-k-frequent-words](https://github.com/kanav-cyber/PA/tree/main/0692-top-k-frequent-words/) | Medium |
 | [0735-asteroid-collision](https://github.com/kanav-cyber/PA/tree/main/0735-asteroid-collision/) | Medium |
@@ -251,6 +252,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0011-container-with-most-water](https://github.com/kanav-cyber/PA/tree/main/0011-container-with-most-water/) | Medium |
 | [0179-largest-number](https://github.com/kanav-cyber/PA/tree/main/0179-largest-number/) | Medium |
 | [0455-assign-cookies](https://github.com/kanav-cyber/PA/tree/main/0455-assign-cookies/) | Easy |
+| [0605-can-place-flowers](https://github.com/kanav-cyber/PA/tree/main/0605-can-place-flowers/) | Easy |
 | [0826-most-profit-assigning-work](https://github.com/kanav-cyber/PA/tree/main/0826-most-profit-assigning-work/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/kanav-cyber/PA/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/kanav-cyber/PA/tree/main/1541-minimum-insertions-to-balance-a-parentheses-string/) | Medium |
