@@ -77,6 +77,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0826-most-profit-assigning-work](https://github.com/kanav-cyber/PA/tree/main/0826-most-profit-assigning-work/) | Medium |
 | [0867-transpose-matrix](https://github.com/kanav-cyber/PA/tree/main/0867-transpose-matrix/) | Easy |
 | [0879-profitable-schemes](https://github.com/kanav-cyber/PA/tree/main/0879-profitable-schemes/) | Hard |
+| [0941-valid-mountain-array](https://github.com/kanav-cyber/PA/tree/main/0941-valid-mountain-array/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/kanav-cyber/PA/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [0989-add-to-array-form-of-integer](https://github.com/kanav-cyber/PA/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 | [1248-count-number-of-nice-subarrays](https://github.com/kanav-cyber/PA/tree/main/1248-count-number-of-nice-subarrays/) | Medium |
